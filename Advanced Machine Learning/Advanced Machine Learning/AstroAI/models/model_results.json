@@ -1,0 +1,412 @@
+{
+  "results": [
+    {
+      "model_name": "Random Forest",
+      "accuracy": 0.768,
+      "precision": 0.583,
+      "recall": 0.6222,
+      "f1_score": 0.5923,
+      "training_time": 0.226,
+      "confusion_matrix": [
+        [
+          141,
+          47,
+          10,
+          0
+        ],
+        [
+          1,
+          110,
+          11,
+          0
+        ],
+        [
+          16,
+          3,
+          133,
+          0
+        ],
+        [
+          0,
+          24,
+          4,
+          0
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8924050632911392,
+          "recall": 0.7121212121212122,
+          "f1-score": 0.7921348314606742,
+          "support": 198.0
+        },
+        "1": {
+          "precision": 0.5978260869565217,
+          "recall": 0.9016393442622951,
+          "f1-score": 0.7189542483660131,
+          "support": 122.0
+        },
+        "2": {
+          "precision": 0.8417721518987342,
+          "recall": 0.875,
+          "f1-score": 0.8580645161290322,
+          "support": 152.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 28.0
+        },
+        "accuracy": 0.768,
+        "macro avg": {
+          "precision": 0.5830008255365988,
+          "recall": 0.6221901390958768,
+          "f1-score": 0.5922883989889298,
+          "support": 500.0
+        },
+        "weighted avg": {
+          "precision": 0.7551607044578976,
+          "recall": 0.768,
+          "f1-score": 0.7499618427629601,
+          "support": 500.0
+        }
+      }
+    },
+    {
+      "model_name": "AdaBoost",
+      "accuracy": 0.754,
+      "precision": 0.7311,
+      "recall": 0.7234,
+      "f1_score": 0.7083,
+      "training_time": 0.377,
+      "confusion_matrix": [
+        [
+          117,
+          48,
+          28,
+          5
+        ],
+        [
+          2,
+          96,
+          19,
+          5
+        ],
+        [
+          0,
+          2,
+          149,
+          1
+        ],
+        [
+          0,
+          10,
+          3,
+          15
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9831932773109243,
+          "recall": 0.5909090909090909,
+          "f1-score": 0.7381703470031545,
+          "support": 198.0
+        },
+        "1": {
+          "precision": 0.6153846153846154,
+          "recall": 0.7868852459016393,
+          "f1-score": 0.6906474820143885,
+          "support": 122.0
+        },
+        "2": {
+          "precision": 0.7487437185929648,
+          "recall": 0.9802631578947368,
+          "f1-score": 0.8490028490028491,
+          "support": 152.0
+        },
+        "3": {
+          "precision": 0.5769230769230769,
+          "recall": 0.5357142857142857,
+          "f1-score": 0.5555555555555556,
+          "support": 28.0
+        },
+        "accuracy": 0.754,
+        "macro avg": {
+          "precision": 0.7310611720528954,
+          "recall": 0.7234429451049381,
+          "f1-score": 0.7083440583939868,
+          "support": 500.0
+        },
+        "weighted avg": {
+          "precision": 0.7994241667289258,
+          "recall": 0.754,
+          "f1-score": 0.7500414202327372,
+          "support": 500.0
+        }
+      }
+    },
+    {
+      "model_name": "Gradient Boosting",
+      "accuracy": 0.96,
+      "precision": 0.9351,
+      "recall": 0.903,
+      "f1_score": 0.9159,
+      "training_time": 8.819,
+      "confusion_matrix": [
+        [
+          191,
+          4,
+          0,
+          3
+        ],
+        [
+          0,
+          119,
+          3,
+          0
+        ],
+        [
+          1,
+          0,
+          151,
+          0
+        ],
+        [
+          0,
+          9,
+          0,
+          19
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9947916666666666,
+          "recall": 0.9646464646464646,
+          "f1-score": 0.9794871794871794,
+          "support": 198.0
+        },
+        "1": {
+          "precision": 0.9015151515151515,
+          "recall": 0.9754098360655737,
+          "f1-score": 0.937007874015748,
+          "support": 122.0
+        },
+        "2": {
+          "precision": 0.9805194805194806,
+          "recall": 0.993421052631579,
+          "f1-score": 0.9869281045751634,
+          "support": 152.0
+        },
+        "3": {
+          "precision": 0.8636363636363636,
+          "recall": 0.6785714285714286,
+          "f1-score": 0.76,
+          "support": 28.0
+        },
+        "accuracy": 0.96,
+        "macro avg": {
+          "precision": 0.9351156655844156,
+          "recall": 0.9030121954787615,
+          "f1-score": 0.9158557895195227,
+          "support": 500.0
+        },
+        "weighted avg": {
+          "precision": 0.9603487554112554,
+          "recall": 0.96,
+          "f1-score": 0.9590929881276151,
+          "support": 500.0
+        }
+      }
+    },
+    {
+      "model_name": "XGBoost",
+      "accuracy": 0.978,
+      "precision": 0.9602,
+      "recall": 0.9773,
+      "f1_score": 0.9683,
+      "training_time": 2.956,
+      "confusion_matrix": [
+        [
+          190,
+          5,
+          0,
+          3
+        ],
+        [
+          0,
+          121,
+          1,
+          0
+        ],
+        [
+          1,
+          0,
+          151,
+          0
+        ],
+        [
+          0,
+          1,
+          0,
+          27
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.9947643979057592,
+          "recall": 0.9595959595959596,
+          "f1-score": 0.9768637532133676,
+          "support": 198.0
+        },
+        "1": {
+          "precision": 0.952755905511811,
+          "recall": 0.9918032786885246,
+          "f1-score": 0.9718875502008032,
+          "support": 122.0
+        },
+        "2": {
+          "precision": 0.993421052631579,
+          "recall": 0.993421052631579,
+          "f1-score": 0.993421052631579,
+          "support": 152.0
+        },
+        "3": {
+          "precision": 0.9,
+          "recall": 0.9642857142857143,
+          "f1-score": 0.9310344827586207,
+          "support": 28.0
+        },
+        "accuracy": 0.978,
+        "macro avg": {
+          "precision": 0.9602353390122872,
+          "recall": 0.9772765013004443,
+          "f1-score": 0.9683017097010925,
+          "support": 500.0
+        },
+        "weighted avg": {
+          "precision": 0.9787991425155625,
+          "recall": 0.978,
+          "f1-score": 0.9781165395559724,
+          "support": 500.0
+        }
+      }
+    },
+    {
+      "model_name": "Neural Network",
+      "accuracy": 0.722,
+      "precision": 0.5459,
+      "recall": 0.5814,
+      "f1_score": 0.5545,
+      "training_time": 37.363,
+      "confusion_matrix": [
+        [
+          134,
+          45,
+          19,
+          0
+        ],
+        [
+          8,
+          96,
+          18,
+          0
+        ],
+        [
+          10,
+          11,
+          131,
+          0
+        ],
+        [
+          1,
+          21,
+          6,
+          0
+        ]
+      ],
+      "classification_report": {
+        "0": {
+          "precision": 0.8758169934640523,
+          "recall": 0.6767676767676768,
+          "f1-score": 0.7635327635327636,
+          "support": 198.0
+        },
+        "1": {
+          "precision": 0.5549132947976878,
+          "recall": 0.7868852459016393,
+          "f1-score": 0.6508474576271186,
+          "support": 122.0
+        },
+        "2": {
+          "precision": 0.7528735632183908,
+          "recall": 0.8618421052631579,
+          "f1-score": 0.803680981595092,
+          "support": 152.0
+        },
+        "3": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1-score": 0.0,
+          "support": 28.0
+        },
+        "accuracy": 0.722,
+        "macro avg": {
+          "precision": 0.5459009628700328,
+          "recall": 0.5813737569831186,
+          "f1-score": 0.5545153006887436,
+          "support": 500.0
+        },
+        "weighted avg": {
+          "precision": 0.7110959365607913,
+          "recall": 0.722,
+          "f1-score": 0.7054847724248994,
+          "support": 500.0
+        }
+      }
+    }
+  ],
+  "best_model": "XGBoost",
+  "comparison_table": [
+    {
+      "Model": "Random Forest",
+      "Accuracy": 0.768,
+      "Precision": 0.583,
+      "Recall": 0.6222,
+      "F1-Score": 0.5923,
+      "Training Time (s)": 0.226
+    },
+    {
+      "Model": "AdaBoost",
+      "Accuracy": 0.754,
+      "Precision": 0.7311,
+      "Recall": 0.7234,
+      "F1-Score": 0.7083,
+      "Training Time (s)": 0.377
+    },
+    {
+      "Model": "Gradient Boosting",
+      "Accuracy": 0.96,
+      "Precision": 0.9351,
+      "Recall": 0.903,
+      "F1-Score": 0.9159,
+      "Training Time (s)": 8.819
+    },
+    {
+      "Model": "XGBoost",
+      "Accuracy": 0.978,
+      "Precision": 0.9602,
+      "Recall": 0.9773,
+      "F1-Score": 0.9683,
+      "Training Time (s)": 2.956
+    },
+    {
+      "Model": "Neural Network",
+      "Accuracy": 0.722,
+      "Precision": 0.5459,
+      "Recall": 0.5814,
+      "F1-Score": 0.5545,
+      "Training Time (s)": 37.363
+    }
+  ]
+}
